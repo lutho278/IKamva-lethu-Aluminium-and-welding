@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | IKAMVA LETHU</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo"><h1>IKAMVA LETHU</h1><p class="subtitle">ALUMINIUM & WELDING</p></div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html" class="active">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+            </div>
+        </div>
+    </header>
+    
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <div class="logo"><h2>IKAMVA LETHU</h2></div>
+            <div class="close-menu"><i class="fas fa-times"></i></div>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
+    <section class="hero" style="background-image: linear-gradient(rgba(10,37,64,0.9), rgba(10,37,64,0.9)), url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1920');">
+        <div class="container">
+            <h1>Our Products & Projects</h1>
+            <p class="hero-tagline">Browse our catalogue and completed work</p>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <div style="display: flex; justify-content: center; gap: 10px; margin-bottom: 40px; flex-wrap: wrap;">
+                <button class="filter-btn active" data-filter="all">All Work</button>
+                <button class="filter-btn" data-filter="aluminium">Aluminium</button>
+                <button class="filter-btn" data-filter="gates">Gates & Steel</button>
+            </div>
+
+            <div class="gallery-grid">
+                
+                <div class="gallery-item" data-category="gates">
+                    <span class="price-badge">R8 500</span>
+                    <img src="images/8500.jpeg" alt="Steel Gate">
+                    <div class="gallery-overlay">
+                        <h4>Steel Security Gate</h4>
+                        <p>Heavy duty sliding gate (Motor optional)</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="aluminium">
+                    <span class="price-badge">R6 500</span>
+                    <img src="images/2d.jpeg" alt="Black Aluminium Door">
+                    <div class="gallery-overlay">
+                        <h4>Aluminium Door (Black)</h4>
+                        <p>Modern entrance door with glass</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="aluminium">
+                    <span class="price-badge">R6 200</span>
+                    <img src="images/WhatsApp Image 2025-12-10 at 20.10.02.jpeg" alt="Brown Aluminium Door">
+                    <div class="gallery-overlay">
+                        <h4>Aluminium Door (Brown)</h4>
+                        <p>Modern entrance door with glass</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="aluminium">
+                    <span class="price-badge">R4 500</span>
+                    <img src="images/2ww.jpeg" alt="Big Window">
+                    <div class="gallery-overlay">
+                        <h4>Large Aluminium Window</h4>
+                        <p>Maximized light and view</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="aluminium">
+                    <span class="price-badge">R2 600</span>
+                    <img src="images/3w.jpeg" alt="Medium Window">
+                    <div class="gallery-overlay">
+                        <h4>Medium Aluminium Window</h4>
+                        <p>Standard bedroom size</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="aluminium">
+                    <span class="price-badge">R1 500</span>
+                    <img src="images/WhatsApp Image 2025-12-10 at 20.09.23 (1).jpeg" alt="Small Window">
+                    <div class="gallery-overlay">
+                        <h4>Small Aluminium Window</h4>
+                        <p>Bathroom / Kitchen size</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="gates">
+                    <img src="images/steelg.jpeg" alt="Fencing">
+                    <div class="gallery-overlay">
+                        <h4>Palisade Fencing</h4>
+                        <p>Custom installation (Quote based)</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="gates">
+                    <img src="images/bwww.jpeg" alt="Balustrade">
+                    <div class="gallery-overlay">
+                        <h4>Window Burglar</h4>
+                        <p>Room or kitchen burglar bars</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="aluminium">
+                    <img src="images/3d.jpeg" alt="Shopfront">
+                    <div class="gallery-overlay">
+                        <h4>Aluminium Door</h4>
+                        <p>Aluminium door with glass</p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px; color: #666; font-size: 0.9rem;">
+                <p><em>* Prices subject to change. Custom sizes available on request.</em></p>
+            </div>
+        </div>
+    </section>
+
+    <div id="imageModal" class="image-modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="fullImage">
+        <div id="caption"></div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div style="text-align: center;">
+                <h3 style="margin-bottom: 10px;">IKAMVA LETHU</h3>
+                <p>Ntlazane Road, Litha Park, Khayelitsha, 7784</p>
+                <p style="margin-top: 20px; font-size: 0.8rem;">&copy; 2024 Ikamva Lethu. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
